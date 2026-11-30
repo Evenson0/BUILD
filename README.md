@@ -2,8 +2,8 @@
 
 FR / EN · https://evenson0.github.io/BUILD/
 
-BUILD est une application autonome de défis ambitieux et concrets. La collection principale contient vingt défis dans dix domaines, organisés en paires progressives. Les 275 défis précédents sont préservés dans une collection distincte, avec leurs anciens acquis. Aucun autre système n'est requis. Les preuves, notes, modifications et préférences sont sauvegardées localement et exportables.
+Un seul catalogue de 72 défis concrets répartis dans douze domaines. Les défis ont des prérequis internes et un résultat démontrable. Les notes et preuves des défis supprimés du catalogue sont préservées dans les sauvegardes JSON (retiredRecords), sans catégorie ancienne dans l'application. Les vingt défis audacieux précédents gardent leurs identifiants et leur progression. BUILD est indépendant de tout autre système.
 
-BUILD is a standalone application for bold, tangible challenges. The main collection contains twenty challenges across ten domains, organized in progressive pairs. All 275 previous challenges and achievements are preserved in a separate collection. No other system is required. Evidence, notes, edits and preferences are stored locally and exportable.
+One catalog of 72 tangible challenges across twelve domains. Challenges have internal prerequisites and demonstrable outcomes. Notes and evidence from removed challenges are preserved in JSON backups (retiredRecords), without a legacy category in the app. The previous twenty bold challenges keep their IDs and progress. BUILD is independent of any other system.
 
-GitHub Pages: main / root. Storage: build.workspace.v2, compatible with earlier backups. No cross-device sync or encryption.
+GitHub Pages: main / root. Browser storage: build.workspace.v2. Local, unencrypted, no cross-device sync.
