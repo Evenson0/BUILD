@@ -1,29 +1,21 @@
 # BUILD
 
-Arbre de progression interactif du parcours **Software Building** de Becoming.
+Tableau de progression personnelle avec dix arbres de compétences et 275 défis issus de Becoming.
+
+## Domaines
+
+Recherche, actuariat, mathématiques, Lean, écriture, carrière et leadership, création logicielle, anglais, capital et finance, condition physique.
 
 ## Utilisation
 
-- Ouvrir `index.html` dans un navigateur moderne (aucune installation nécessaire).
-- Sélectionner un défi disponible, valider chaque critère et fournir une preuve.
-- Les défis suivants se débloquent uniquement lorsque tous leurs prérequis sont accomplis.
-- Les acquis sont conservés dans le stockage local du navigateur. Exporter/importer un JSON pour sauvegarder ou transférer la progression.
+Ouvrir https://evenson0.github.io/BUILD/ ou `index.html` dans un navigateur moderne. Choisir un domaine, sélectionner un défi disponible, valider ses critères et fournir une preuve. Les successeurs deviennent disponibles lorsque tous leurs prérequis sont validés, y compris entre domaines.
+
+La progression globale et par domaine est calculée automatiquement. Les acquis restent dans le navigateur (clé `build.progress.v1`, compatible avec la version précédente). Exporter/importer un JSON pour les transférer. Aucun compte ni serveur nécessaire. Ne pas enregistrer de données confidentielles dans les preuves. Les jalons physiques privilégient les routines soutenables et les capacités, sans objectifs chiffrés de poids.
 
 ## Architecture
 
-- `index.html` : interface, styles, données des 23 défis, logique de dépendances et persistance.
-- Les données sont intégrées dans le bloc JSON identifié par `data`. Les identifiants des défis doivent rester stables pour préserver les sauvegardes.
-- Les connexions représentent un graphe orienté acyclique : un défi peut avoir plusieurs prérequis.
-- Aucun compte, aucune dépendance externe, aucun serveur et aucune donnée confidentielle nécessaire.
+`index.html` contient l'interface, les styles, les données JSON des défis et le moteur de dépendances. Les identifiants stables préservent les sauvegardes. Le graphe doit rester acyclique. Les critères sont généralement repris en anglais depuis Becoming. Aucun acquis n'est déclaré automatiquement.
 
-## Publication GitHub Pages
+## Publication
 
-Dans Settings → Pages, choisir Deploy from a branch → main → / (root) → Save si GitHub Pages est disponible pour le dépôt. Un dépôt privé nécessite un forfait GitHub compatible. Le site publié peut être public même si le dépôt est privé : ne pas inclure de données personnelles.
-
-URL attendue après activation : https://evenson0.github.io/BUILD/
-
-Accès de secours via le blog : https://evenson0.github.io/build/
-
-## Évolution
-
-Ce dépôt devient la source de développement indépendante de BUILD. La copie du blog reste temporairement disponible jusqu'à confirmation du déploiement indépendant. Les deux copies ne sont pas synchronisées automatiquement. La progression ne synchronise pas non plus les autres domaines de Becoming.
+GitHub Pages : branche main, racine du dépôt. L'application est indépendante du blog ; les anciens tableaux Becoming ne sont pas synchronisés automatiquement avec les acquis locaux de BUILD.
